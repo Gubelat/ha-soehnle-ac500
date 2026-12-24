@@ -1,0 +1,131 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Soehnle Airfresh Clean Connect 500",
+        "description": "Bluetooth must be switched on at the purifier.",
+        "data": {
+          "address": "Bluetooth address",
+          "name": "Name"
+        }
+      },
+      "confirm": {
+        "description": "Set up purifier {address}?"
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid Bluetooth address"
+    },
+    "abort": {
+      "already_configured": "Device is already configured",
+      "already_in_progress": "Setup is already in progress"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connectivity": {
+        "name": "Connection"
+      }
+    },
+    "button": {
+      "pair": {
+        "name": "Pair"
+      }
+    },
+    "select": {
+      "timer": {
+        "name": "Timer",
+        "state": {
+          "off": "Off",
+          "2h": "2 h",
+          "4h": "4 h",
+          "8h": "8 h"
+        }
+      }
+    },
+    "fan": {
+      "fan": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Auto",
+              "night": "Night"
+            }
+          }
+        }
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Power"
+      },
+      "uvc": {
+        "name": "UV-C"
+      },
+      "night": {
+        "name": "Night mode"
+      },
+      "auto": {
+        "name": "Auto mode"
+      },
+      "buzzer": {
+        "name": "Buzzer"
+      }
+    },
+    "sensor": {
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "air_quality": {
+        "name": "Air quality",
+        "state": {
+          "good": "Good",
+          "moderate": "Moderate",
+          "unhealthy_sensitive": "Unhealthy for sensitive groups",
+          "unhealthy": "Unhealthy",
+          "very_unhealthy": "Very unhealthy",
+          "hazardous": "Hazardous"
+        }
+      },
+      "filter_used_hours": {
+        "name": "Filter hours used"
+      },
+      "filter_remaining_hours": {
+        "name": "Filter hours remaining"
+      },
+      "filter_pct_used": {
+        "name": "Filter used"
+      },
+      "last_session": {
+        "name": "Last session duration"
+      }
+    }
+  },
+  "exceptions": {
+    "not_visible": {
+      "message": "The purifier is not visible over Bluetooth. Is it plugged in, in range, and is its Bluetooth symbol lit?"
+    },
+    "connection_failed": {
+      "message": "Bluetooth connection failed: {detail}"
+    },
+    "no_status": {
+      "message": "Connected, but the purifier sends no status."
+    },
+    "not_confirmed": {
+      "message": "The purifier did not confirm the command. If this keeps happening, pair it once."
+    },
+    "held": {
+      "message": "The purifier ignores remote commands until it has been switched on once at its panel."
+    },
+    "pair_timeout": {
+      "message": "Pairing was not confirmed. Press the Bluetooth key on the purifier while it runs."
+    },
+    "powered_off": {
+      "message": "The purifier is switched off and does not take this command. Switch it on first."
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Soehnle Airfresh Clean Connect 500",
+        "description": "Bluetooth muss am Luftreiniger eingeschaltet sein.",
+        "data": {
+          "address": "Bluetooth-Adresse",
+          "name": "Name"
+        }
+      },
+      "confirm": {
+        "description": "Luftreiniger {address} einrichten?"
+      }
+    },
+    "error": {
+      "invalid_address": "Ungültige Bluetooth-Adresse"
+    },
+    "abort": {
+      "already_configured": "Gerät ist bereits eingerichtet",
+      "already_in_progress": "Einrichtung läuft bereits"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connectivity": {
+        "name": "Verbindung"
+      }
+    },
+    "button": {
+      "pair": {
+        "name": "Koppeln"
+      }
+    },
+    "select": {
+      "timer": {
+        "name": "Timer",
+        "state": {
+          "off": "Aus",
+          "2h": "2 Std.",
+          "4h": "4 Std.",
+          "8h": "8 Std."
+        }
+      }
+    },
+    "fan": {
+      "fan": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "auto": "Automatik",
+              "night": "Nacht"
+            }
+          }
+        }
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Betrieb"
+      },
+      "uvc": {
+        "name": "UV-C"
+      },
+      "night": {
+        "name": "Nachtmodus"
+      },
+      "auto": {
+        "name": "Automatik"
+      },
+      "buzzer": {
+        "name": "Signalton"
+      }
+    },
+    "sensor": {
+      "pm25": {
+        "name": "PM2,5"
+      },
+      "temperature": {
+        "name": "Temperatur"
+      },
+      "air_quality": {
+        "name": "Luftqualität",
+        "state": {
+          "good": "Gut",
+          "moderate": "Mäßig",
+          "unhealthy_sensitive": "Ungesund für Empfindliche",
+          "unhealthy": "Ungesund",
+          "very_unhealthy": "Sehr ungesund",
+          "hazardous": "Gefährlich"
+        }
+      },
+      "filter_used_hours": {
+        "name": "Filter Betriebsstunden"
+      },
+      "filter_remaining_hours": {
+        "name": "Filter Reststunden"
+      },
+      "filter_pct_used": {
+        "name": "Filter verbraucht"
+      },
+      "last_session": {
+        "name": "Letzte Sitzungsdauer"
+      }
+    }
+  },
+  "exceptions": {
+    "not_visible": {
+      "message": "Der Luftreiniger ist per Bluetooth nicht zu sehen. Ist er eingesteckt, in Reichweite, und leuchtet das Bluetooth-Symbol?"
+    },
+    "connection_failed": {
+      "message": "Bluetooth-Verbindung fehlgeschlagen: {detail}"
+    },
+    "no_status": {
+      "message": "Verbunden, aber der Luftreiniger sendet keinen Status."
+    },
+    "not_confirmed": {
+      "message": "Der Luftreiniger hat den Befehl nicht bestätigt. Falls das immer passiert, einmal koppeln."
+    },
+    "held": {
+      "message": "Der Luftreiniger ignoriert Fernbefehle, bis er einmal am Gerät eingeschaltet wurde."
+    },
+    "pair_timeout": {
+      "message": "Kopplung nicht bestätigt. Während des Vorgangs die Bluetooth-Taste am Gerät drücken."
+    },
+    "powered_off": {
+      "message": "Der Luftreiniger ist ausgeschaltet und nimmt diesen Befehl nicht an. Erst einschalten."
+    }
+  }
+}

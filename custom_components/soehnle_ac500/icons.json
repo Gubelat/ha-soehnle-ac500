@@ -1,0 +1,62 @@
+{
+  "entity": {
+    "fan": {
+      "fan": {
+        "default": "mdi:air-purifier",
+        "state_attributes": {
+          "preset_mode": {
+            "default": "mdi:fan",
+            "state": {
+              "auto": "mdi:fan-auto",
+              "night": "mdi:weather-night"
+            }
+          }
+        }
+      }
+    },
+    "button": {
+      "pair": {
+        "default": "mdi:bluetooth-connect"
+      }
+    },
+    "select": {
+      "timer": {
+        "default": "mdi:timer-outline"
+      }
+    },
+    "switch": {
+      "power": {
+        "default": "mdi:power"
+      },
+      "uvc": {
+        "default": "mdi:lightbulb-fluorescent-tube"
+      },
+      "night": {
+        "default": "mdi:weather-night"
+      },
+      "auto": {
+        "default": "mdi:fan-auto"
+      },
+      "buzzer": {
+        "default": "mdi:volume-high"
+      }
+    },
+    "sensor": {
+      "air_quality": {
+        "default": "mdi:leaf"
+      },
+      "filter_used_hours": {
+        "default": "mdi:air-filter"
+      },
+      "filter_remaining_hours": {
+        "default": "mdi:air-filter"
+      },
+      "filter_pct_used": {
+        "default": "mdi:air-filter"
+      },
+      "last_session": {
+        "default": "mdi:bluetooth"
+      }
+    }
+  }
+}
